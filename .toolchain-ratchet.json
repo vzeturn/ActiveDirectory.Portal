@@ -1,0 +1,14 @@
+{
+  "banned": [
+    "tsc",
+    "eslint",
+    "prettier",
+    "jest",
+    "webpack",
+    "black",
+    "flake8",
+    "isort",
+    "pip"
+  ],
+  "rt": "RT-3603"
+}
