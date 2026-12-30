@@ -12,7 +12,7 @@
 # is sent to curl on stdin (never on the command line) and is never printed.
 #
 # pii-check also takes `--file <path>` instead of an event id: it scans a local event JSON
-# without any network call (used by tools/test-sentry-read.sh).
+# without any network call.
 #
 # Exit codes: 0 ok / clean, 1 PII found (pii-check), 2 usage or configuration error,
 # 3 HTTP or network error, 4 internal error.
